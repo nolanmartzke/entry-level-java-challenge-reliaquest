@@ -52,3 +52,7 @@ To format code according to style guidelines, you can run **spotlessApply** task
 
 The spotless plugin will also execute check-and-validation tasks as part of the gradle **build** task.
 `./gradlew build`
+
+## Security Considerations
+
+These endpoints would normally be secured using JWT-based authentication, where authorized clients include a signed token with each request. I kept authentication out here to keep the example focused on API structure/design.
